@@ -2,24 +2,24 @@ The library has 2 Artisan commands that can be used for testing or something els
 
 # trustpilot:score
 
-> ### Description:
+> ### Description
 > Gets the TrustScore of a given domain and outputs it to the console.
 
-> ### Usage:
+> ### Usage
 > `trustpilot:score [<domain>]`
 
-> ### Arguments:
+> ### Arguments
 > domain - The domain for which to get the TrustScore.
 
 # trustpilot:reviews
 
-> ### Description:
+> ### Description
 > Gets the reviews of a given domain and outputs them to the console.
 
-> ### Usage:
+> ### Usage
 > `trustpilot:reviews [<domain> [<language>]]`
 
-> ### Arguments:
+> ### Arguments
 > domain - The domain for which to get the TrustPilot reviews. <br>
 > language - The language in which to get the TrustPilot reviews.
 
